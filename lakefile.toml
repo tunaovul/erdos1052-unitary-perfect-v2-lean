@@ -1,0 +1,20 @@
+name = "erdos1052_unitary_perfect_v2"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["Erdos1052UnitaryPerfect"]
+
+# Options shared with google-deepmind/formal-conjectures.
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+# Mathlib comes in transitively, at the commit formal-conjectures pins.
+[[require]]
+name = "formal_conjectures"
+git = "https://github.com/google-deepmind/formal-conjectures"
+rev = "54914c8e4fcb429392af49d784274db329ae9feb"
+
+[[lean_lib]]
+name = "Erdos1052UnitaryPerfect"
