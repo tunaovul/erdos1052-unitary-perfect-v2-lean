@@ -90,12 +90,12 @@ node `split p` branches on the next fact about the prime $p$ (it does not divide
 its exponent equals the current lower bound or exceeds it). A leaf closes its state with one of
 four arguments, all read off from the product formula:
 
-- `big`: the fixed components already give $\sigma^*(n)/n > 2$;
-- `sol`: the fixed components give exactly 2, so $n$ is their product, one of the four numbers;
-- `div r k`: the prime power $r^k$ divides the known part of the left side (the fixed
-  components, and a factor 2 for each further odd prime known to divide $n$) but not $2n$;
-- `small B k`: every remaining prime is at least $B$, there are at most $k$ of them (the factors
-  2 on the left cannot exceed $v_2(2n)$), and even then $\sigma^*(n)/n < 2$.
+- `big`: the fixed components already give $`\sigma^*(n)/n > 2`$;
+- `sol`: the fixed components give exactly 2, so $`n`$ is their product, one of the four numbers;
+- `div r k`: the prime power $`r^k`$ divides the known part of the left side (the fixed
+  components, and a factor 2 for each further odd prime known to divide $`n`$) but not $`2n`$;
+- `small B k`: every remaining prime is at least $`B`$, there are at most $`k`$ of them (the factors
+  2 on the left cannot exceed $`v_2(2n)`$), and even then $`\sigma^*(n)/n < 2`$.
 
 The checker `check : St → Cert → Bool` is an ordinary Lean function, and `check_sound` proves
 that whenever it returns `true` on a state that $n$ satisfies, $n \in \lbrace 6, 60, 90, 87360\rbrace$.
