@@ -98,7 +98,7 @@ four arguments, all read off from the product formula:
   2 on the left cannot exceed $v_2(2n)$), and even then $\sigma^*(n)/n < 2$.
 
 The checker `check : St → Cert → Bool` is an ordinary Lean function, and `check_sound` proves
-that whenever it returns `true` on a state that $n$ satisfies, $n \in \{6, 60, 90, 87360\}$.
+that whenever it returns `true` on a state that $n$ satisfies, $n \in \lbrace 6, 60, 90, 87360\rbrace$.
 Primality of the numbers it relies on is checked by trial division inside the checker.
 
 **Seven certificates** (`Erdos1052UnitaryPerfect/Proof.lean`), one for each value
