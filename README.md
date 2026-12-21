@@ -119,11 +119,10 @@ not trusted, since Lean checks them.
 
 ## Background
 
-- Subbarao and Warren (1966) showed that $6, 60, 90$ are the only unitary perfect numbers with
-  $v_2(n) \le 2$. This is formal-conjectures' `subbarao_warren` variant.
-- Subbarao, Cook, Newberry and Weber (1972) showed that a unitary perfect number $2^a m$ ($m$ odd)
-  other than the known ones has $a \ge 11$, as reported by Wall (1987, 1988). We have not read the
-  1972 paper. Since the fifth known number has $a = 18$, this covers the statement here.
+- The theorem is Subbarao and Warren's (1966). It is stated in full, and attributed to them, as
+  Theorem 1 of Subbarao, Cook, Newberry and Weber (1972) and as Theorem A of Subbarao (1970). The
+  case $v_2(n) \le 2$ is formal-conjectures' `subbarao_warren` variant.
+- Theorem 2 of the 1972 paper excludes $v_2(n) = 8, 9, 10$, which is not proved here.
 - T. Maciejewski's exhaustive search (preprint, Zenodo,
   [10.5281/zenodo.24543262](https://doi.org/10.5281/zenodo.24543262), 2026, not peer reviewed)
   works from the same balance $(2^a + 1) \prod (p^e + 1) = 2^{a+1} \prod p^e$ with search trees
@@ -166,8 +165,7 @@ proving, and the proof was checked by Lean's kernel.
 
 ## Credits
 
-- M. V. Subbarao and L. J. Warren, and M. V. Subbarao, T. J. Cook, R. S. Newberry and
-  J. M. Weber, for the mathematics; C. R. Wall, for the account of the 1972 result.
+- M. V. Subbarao and L. J. Warren, for the theorem.
 - Dmitrii Schultsev, for the Lean proof of the cutoff-2 case.
 - [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures),
   for the definitions, the `subbarao_warren` statement and the lemmas used for the converse
@@ -176,12 +174,12 @@ proving, and the proof was checked by Lean's kernel.
 ## References
 
 - M. V. Subbarao and L. J. Warren, *Unitary perfect numbers*, Canad. Math. Bull. 9 (1966),
-  147–153.
+  147–153. The source of the theorem. We read it through the next two papers, which state it in full.
+- M. V. Subbarao, *Are there an infinity of unitary perfect numbers?*, Amer. Math. Monthly 77
+  (1970), 389–390 ([PDF](https://www.math.ualberta.ca/~subbarao/documents/1970Infinity.pdf)), Theorem A.
 - M. V. Subbarao, T. J. Cook, R. S. Newberry and J. M. Weber, *On unitary perfect numbers*,
-  Delta 3 (1972), no. 1, 22–26.
-- C. R. Wall, *On the largest odd component of a unitary perfect number*, Fibonacci Quart. 25
-  (1987), 312–316, and *New unitary perfect numbers have at least nine odd components*,
-  Fibonacci Quart. 26 (1988), 312–317.
+  Delta 3 (1972), no. 1, 22–26 ([PDF](https://www.math.ualberta.ca/~subbarao/documents/Subbarao_Cook_Newberry_Weber1972.pdf)), Theorem 1. Its Theorem 2
+  excludes $v_2(n) = 8, 9, 10$.
 - T. Maciejewski, preprint on unitary perfect numbers, Zenodo,
   [10.5281/zenodo.24543262](https://doi.org/10.5281/zenodo.24543262) (2026), not peer
   reviewed.
